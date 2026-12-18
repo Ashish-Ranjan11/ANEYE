@@ -30,7 +30,7 @@ import "../mvp-workstation.css";
 const API =
   import.meta.env.VITE_API_URL ||
   (import.meta.env.PROD
-    ? "https://netraai-api-production.up.railway.app"
+    ? "https://netraai-api.onrender.com"
     : "http://127.0.0.1:8000");
 
 const ADVANCED_META = {
@@ -421,9 +421,7 @@ function PdfPreview({ url, onClose }) {
 }
 
 
-const STRUCTURE_API_BASE = import.meta.env.PROD
-  ? "https://netraai-api-production.up.railway.app"
-  : (import.meta.env.VITE_API_URL || "http://127.0.0.1:8000");
+const STRUCTURE_API_BASE = API;
 
 
 function structureArtifactUrl(path) {
